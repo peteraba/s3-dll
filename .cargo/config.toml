@@ -1,0 +1,3 @@
+# Static C runtime: client PCs may not have the VC++ redistributable.
+[target.i686-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
